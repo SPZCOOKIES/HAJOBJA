@@ -1,0 +1,16 @@
+firebase/.DS_Store
+/functions/node_modules
+/node_modules
+utils/.DS_Store
+types/.DS_Store
+setAdmin.cjs
+services/.DS_Store
+hooks/.DS_Store
+/functions/lib
+functions/.env
+functions/.DS_Store
+firebase/helpers/.DS_Store
+dist/.DS_Store
+context/.DS_Store
+components/.DS_Store
+.DS_Store
